@@ -25,6 +25,6 @@ const objReturn = <T extends Student>(value: T) => {
 };
 
 const res1 = objReturn(student1);
-const res2 = objReturn(student2);
+//const res2 = objReturn(student2);
 console.log(res1);
-console.log(res2);
+//console.log(res2);
