@@ -16,5 +16,6 @@ type ProductDetails = Required<Product>;
 type Optional = Partial<Product>;
 // Read only করে দেওয়া
 type ReadOnlyProduct = Readonly<Product>;
+
 // Record
 const RecordType: Record<string, unknown> = {};
