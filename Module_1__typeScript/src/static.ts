@@ -4,7 +4,8 @@ class Counter {
   static count: number = 0;
 
   increment() {
-    return (Counter.count = Counter.count + 1); // েএখানে this.conunt দেওয়ার কথা ছিল কিন্তু count কে ‍static করাতে সে Counter এর সাথে যুক্ত হয়ে গেছে এবং এজন্য এখন তাকে Counter.count দিতে হচ্ছে।
+    return (Counter.count = Counter.count + 1); // েএখানে this.conunt দেওয়ার কথা ছিল কিন্তু count কে ‍static করাতে সে  
+                                                // Counter এর সাথে যুক্ত হয়ে গেছে এবং এজন্য এখন তাকে Counter.count দিতে হচ্ছে।
   }
   decrement() {
     return (Counter.count = Counter.count - 1);

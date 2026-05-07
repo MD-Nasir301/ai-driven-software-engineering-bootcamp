@@ -25,6 +25,7 @@ const rsB = arrReturn2(25, "asfdas");
 const rsC = arrReturn2(true, 121);
 const rsD = arrReturn2({ name: "Nasir", age: 30 }, [1, 12, 2, 3, 2, 1, 5]);
 
+
 console.log(rsA);
 console.log(rsB);
 console.log(rsC);
