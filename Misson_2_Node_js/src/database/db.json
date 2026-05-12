@@ -3,5 +3,36 @@
     "id": 1,
     "name": "Product-1",
     "Price": 999
+  },
+
+  {
+    "id": 101,
+    "name": "Quantum Flux Headphones",
+    "price": 199.99,
+    "description": "Wireless over-ear headphones with active noise cancellation and 40-hour battery life."
+  },
+  {
+    "id": 102,
+    "name": "EcoStream Water Bottle",
+    "price": 34.5,
+    "description": "Insulated stainless steel bottle that keeps beverages cold for 24 hours or hot for 12 hours."
+  },
+  {
+    "id": 103,
+    "name": "Zenith Mechanical Keyboard",
+    "price": 125.0,
+    "description": "RGB backlit keyboard with tactile brown switches and a brushed aluminum frame."
+  },
+  {
+    "id": 104,
+    "name": "Aura Smart Lamp",
+    "price": 59.95,
+    "description": "Voice-controlled bedside lamp with millions of color options and sunrise simulation."
+  },
+  {
+    "id": 105,
+    "name": "Titanium Multi-Tool",
+    "price": 45.0,
+    "description": "Pocket-sized 12-in-1 tool featuring pliers, wire cutters, and a high-carbon steel blade."
   }
 ]
