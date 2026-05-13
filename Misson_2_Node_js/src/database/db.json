@@ -4,7 +4,6 @@
     "name": "Product-1",
     "Price": 999
   },
-
   {
     "id": 101,
     "name": "Quantum Flux Headphones",
@@ -20,7 +19,7 @@
   {
     "id": 103,
     "name": "Zenith Mechanical Keyboard",
-    "price": 125.0,
+    "price": 125,
     "description": "RGB backlit keyboard with tactile brown switches and a brushed aluminum frame."
   },
   {
@@ -32,7 +31,19 @@
   {
     "id": 105,
     "name": "Titanium Multi-Tool",
-    "price": 45.0,
+    "price": 45,
     "description": "Pocket-sized 12-in-1 tool featuring pliers, wire cutters, and a high-carbon steel blade."
+  },
+  {
+    "id": 1778675345598,
+    "name": "5622",
+    "description": "Mobile",
+    "price": 1500
+  },
+  {
+    "id": 1778687808738,
+    "name": "ABCCCCCCCCCCCC",
+    "description": "Your name",
+    "price": 1200
   }
 ]
