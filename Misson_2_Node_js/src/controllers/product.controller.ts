@@ -29,10 +29,19 @@ export const productController = async (
   } else if (method === "GET" && productId !== null) {
     const products = readProduct();
     const product = products.find((p: Product) => p.id === productId);
+    if (!product) {
+      res.writeHead(404, { "content-type": "application/ json" });
+      res.end(
+        JSON.stringify({
+          message: "Product not found",
+          data: null,
+        }),
+      );
+    }
     res.writeHead(200, { "content-type": "application/json" });
     res.end(
       JSON.stringify({
-        message: "There are all products",
+        message: "Your product is here",
         data: product,
       }),
     );
@@ -58,7 +67,7 @@ export const productController = async (
     const body = await parseBody(req);
     const products = readProduct();
     const index = products.findIndex((p: Product) => p.id === productId);
-  
+
     if (index < 0) {
       res.writeHead(404, { "content-type": "application/json" });
       res.end(JSON.stringify({ message: "Product Not found", data: null }));
@@ -69,11 +78,39 @@ export const productController = async (
       ...body,
     };
     res.writeHead(200, { "content-type": "application/json" });
-    insertProduct(products)
+    insertProduct(products);
     res.end(
       JSON.stringify({
         message: "Product Update successfully",
         data: products[index],
+      }),
+    );
+  } else if (method === "DELETE" && productId !== null) {
+    const products = readProduct();
+    const index = products.findIndex((p: Product) => p.id === productId);
+    const product = products.find((p: Product) => p.id === productId);
+    const productName = product.name;
+
+    if (index < 0) {
+      res.writeHead(404, { "content-type": "application / json" });
+      res.end(
+        JSON.stringify({
+          message: "Id not found",
+          id: productId,
+        }),
+      );
+      console.log("Id not found");
+    }
+
+    products.splice(index, 1);
+    insertProduct(products);
+
+    res.writeHead(200, { "content-type": "application / json" });
+    res.end(
+      JSON.stringify({
+        message: "Product Deleted successfuly",
+        data: null,
+        productName: productName,
       }),
     );
   }

@@ -1,61 +1,14 @@
 [
   {
-    "id": 1,
-    "name": "Product-1",
-    "Price": 999
-  },
-  {
-    "id": 101,
-    "name": "Qu333333333333333s",
-    "price": 1099,
-    "description": "Wir."
-  },
-  {
-    "id": 102,
-    "name": "EcoStream Water Bottle",
-    "price": 34.5,
-    "description": "Insulated stainless steel bottle that keeps beverages cold for 24 hours or hot for 12 hours."
-  },
-  {
-    "id": 103,
-    "name": "Zenith Mechanical Keyboard",
-    "price": 125,
-    "description": "RGB backlit keyboard with tactile brown switches and a brushed aluminum frame."
-  },
-  {
-    "id": 104,
-    "name": "Aura Smart Lamp",
-    "price": 59.95,
-    "description": "Voice-controlled bedside lamp with millions of color options and sunrise simulation."
-  },
-  {
-    "id": 105,
-    "name": "Titanium Multi-Tool",
-    "price": 45,
-    "description": "Pocket-sized 12-in-1 tool featuring pliers, wire cutters, and a high-carbon steel blade."
-  },
-  {
-    "id": 1778675345598,
-    "name": "5622",
-    "description": "Mobile",
-    "price": 1500
-  },
-  {
-    "id": 1778687808738,
-    "name": "ABCCCCCCCCCCCC",
-    "description": "Your name",
-    "price": 1200
-  },
-  {
-    "id": 1778687974318,
-    "name": "ABCCCCCCC",
-    "description": "Your name",
-    "price": 1200
-  },
-  {
     "id": 1778704096699,
     "name": "11233",
     "description": "Mobile",
     "price": 1200
+  },
+  {
+    "id": 1778711252706,
+    "name": "Nasir T-shirt",
+    "price": 2500,
+    "description": "The best quality product in the universe"
   }
 ]
