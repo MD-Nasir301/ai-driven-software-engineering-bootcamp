@@ -36,6 +36,7 @@ export const productController = async (
         data: product,
       }),
     );
+    // Create a product with post method
   } else if (method === "POST" && url === "/product") {
     const body = await parseBody(req);
     const products = readProduct();
@@ -51,6 +52,28 @@ export const productController = async (
       JSON.stringify({
         message: "Product added ",
         data: products,
+      }),
+    );
+  } else if (method === "PUT" && productId !== null) {
+    const body = await parseBody(req);
+    const products = readProduct();
+    const index = products.findIndex((p: Product) => p.id === productId);
+  
+    if (index < 0) {
+      res.writeHead(404, { "content-type": "application/json" });
+      res.end(JSON.stringify({ message: "Product Not found", data: null }));
+    }
+
+    products[index] = {
+      id: products[index].id,
+      ...body,
+    };
+    res.writeHead(200, { "content-type": "application/json" });
+    insertProduct(products)
+    res.end(
+      JSON.stringify({
+        message: "Product Update successfully",
+        data: products[index],
       }),
     );
   }
