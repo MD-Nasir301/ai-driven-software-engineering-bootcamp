@@ -4,7 +4,7 @@ import express, {
   type Response,
 } from "express";
 import config from "./config";
-
+import { userRoute } from "./modules/user/user.route";
 
 const app: Application = express();
 const port = config.port;
@@ -12,6 +12,7 @@ const port = config.port;
 app.use(express.json());
 app.use(express.text());
 
+app.use("/api/user", userRoute);
 
 app.get("/", (req: Request, res: Response) => {
   // res.send("Hello World!");
@@ -19,31 +20,6 @@ app.get("/", (req: Request, res: Response) => {
     message: "Express Server",
     author: "Next Level",
   });
-});
-
-app.post("/api/user/", async (req: Request, res: Response) => {
-  //console.log(req.body);
-  const { name, email, age, password } = req.body;
-  const result = await pool.query(
-    `
-    INSERT INTO users(name, email, age, password) VALUES($1, $2, $3, $4)
-    RETURNING *
-    `,
-    [name, email, age, password],
-  );
-
-  try {
-    res.status(200).json({
-      message: "Created successfully",
-      data: result.rows[0],
-    });
-  } catch (error: any) {
-    res.status(500).json({
-      success: false,
-      message: error.message,
-      data: error,
-    });
-  }
 });
 
 app.get("/api/user", async (req: Request, res: Response) => {
@@ -111,8 +87,8 @@ app.put("/api/user/:id", async (req: Request, res: Response) => {
     password=COALESCE($2, password),
     age=COALESCE($3, age),
     is_active=COALESCE($4, is_active)
-
-     WHERE id =  $5 RETURNING *
+    
+    WHERE id =  $5 RETURNING *
     `,
     [name, password, age, is_active, id],
   );
@@ -136,8 +112,8 @@ app.delete("/api/user/:id", async (req: Request, res: Response) => {
   try {
     const result = await pool.query(
       `
-    DELETE FROM users WHERE id = $1 RETURNING *
-    `,
+      DELETE FROM users WHERE id = $1 RETURNING *
+      `,
       [id],
     );
     if (result.rows.length === 0) {
