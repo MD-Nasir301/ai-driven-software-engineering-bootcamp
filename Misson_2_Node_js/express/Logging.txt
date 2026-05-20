@@ -1,0 +1,4 @@
+
+Method : GET || URL : /api/user || Time : 1779314470104
+
+Method : GET || URL : / || Time : 1779314476515
