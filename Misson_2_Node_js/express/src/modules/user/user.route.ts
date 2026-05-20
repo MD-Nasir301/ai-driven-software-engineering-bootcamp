@@ -1,9 +1,16 @@
 import { Router } from "express";
 import { userControler } from "./user.controller";
 
-
 const router = Router();
 
-router.post("/", userControler.createUser );
+router.post("/", userControler.createUser);
 
-export const  userRoute :Router = router;
+router.get("/", userControler.getAllUsers);
+
+router.get("/:id", userControler.getSingleUser);
+
+router.put("/:id", userControler.updateUser);
+
+router.delete("/:id", userControler.deleteUser);
+
+export const userRoute: Router = router;
