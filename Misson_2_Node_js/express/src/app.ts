@@ -9,7 +9,6 @@ import { profileRoute } from "./modules/profile/profile.route";
 import { authRoute } from "./modules/auth/auth.route";
 import logger from "./middleware/logger";
 
-
 const app: Application = express();
 const port = config.port;
  
