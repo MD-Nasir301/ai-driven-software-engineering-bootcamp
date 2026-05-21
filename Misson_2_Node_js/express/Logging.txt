@@ -2,3 +2,39 @@
 Method : GET || URL : /api/user || Time : 1779314470104
 
 Method : GET || URL : / || Time : 1779314476515
+
+Method : GET || URL : / || Time : 1779314947893
+
+Method : GET || URL : /api/user/11 || Time : 1779314967607
+
+Method : GET || URL : /api/user || Time : 1779322729385
+
+Method : GET || URL : /api/user || Time : 1779322746422
+
+Method : GET || URL : /api/user || Time : 1779322775900
+
+Method : GET || URL : /api/user || Time : 1779346316519
+
+Method : GET || URL : /api/user || Time : 1779346358684
+
+Method : POST || URL : /api/user || Time : 1779346452397
+
+Method : GET || URL : /api/user || Time : 1779346469147
+
+Method : POST || URL : /api/user/login || Time : 1779346500950
+
+Method : POST || URL : /api/user/login || Time : 1779346502700
+
+Method : POST || URL : /api/auth/login || Time : 1779346518438
+
+Method : GET || URL : /api/user || Time : 1779347270632
+
+Method : GET || URL : /api/user || Time : 1779347329856
+
+Method : GET || URL : /api/user || Time : 1779347548281
+
+Method : GET || URL : /api/user || Time : 1779363432019
+
+Method : GET || URL : /api/user || Time : 1779363446964
+
+Method : GET || URL : /api/user || Time : 1779363451383

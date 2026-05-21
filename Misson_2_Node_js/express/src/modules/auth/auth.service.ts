@@ -24,7 +24,7 @@ const loginUserIntoDB = async (payload: {
   }
 
   const user = userData.rows[0];
-  const matchPassword = await bcrypt.compare(password, user.password);
+  const matchPassword = await bcrypt.compare(password, user.password); 
   if (!matchPassword) {
     throw new Error("Invalite Password");
   }
