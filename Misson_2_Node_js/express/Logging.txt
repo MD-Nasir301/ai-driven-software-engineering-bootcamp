@@ -80,3 +80,15 @@ Method : GET || URL : /api/user || Time : 1779367259116
 Method : GET || URL : /api/user || Time : 1779367277084
 
 Method : GET || URL : /api/user || Time : 1779367339338
+
+Method : POST || URL : /api/auth/login || Time : 1779396564720
+
+Method : POST || URL : /api/auth/login || Time : 1779396576188
+
+Method : GET || URL : /api/user || Time : 1779396622922
+
+Method : GET || URL : /api/user || Time : 1779396642140
+
+Method : GET || URL : /api/user || Time : 1779396706070
+
+Method : GET || URL : /api/user || Time : 1779396776368
