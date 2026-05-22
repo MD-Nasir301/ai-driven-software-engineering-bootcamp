@@ -4,4 +4,5 @@ export interface User {
   password: string;
   age: number;
   is_active?: boolean;
+  role?: "admin" | "agent" | "user";
 }
