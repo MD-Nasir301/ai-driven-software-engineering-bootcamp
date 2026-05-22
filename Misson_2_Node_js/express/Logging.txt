@@ -162,3 +162,7 @@ Method : GET || URL : /api/user || Time : 1779401084319
 Method : GET || URL : /api/user || Time : 1779401379599
 
 Method : GET || URL : /api/user || Time : 1779408362451
+
+Method : POST || URL : /auth/login || Time : 1779411016086
+
+Method : POST || URL : /api/auth/login || Time : 1779411030746

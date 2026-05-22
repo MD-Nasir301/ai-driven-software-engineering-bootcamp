@@ -40,7 +40,13 @@ const loginUserIntoDB = async (payload: {
   const acceessToken = jwt.sign(jwtpayload, config.secret as string, {
     expiresIn: "1d",
   });
-  return { acceessToken };
+
+  const refreshToken = jwt.sign(jwtpayload, config.refresh_secret as string, {
+    expiresIn: "1d",
+  });
+
+
+  return { acceessToken, refreshToken };
 };
 
 // Generate Token
