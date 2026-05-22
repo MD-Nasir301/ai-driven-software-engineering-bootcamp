@@ -5,9 +5,6 @@ import { pool } from "../db";
 import type { ROLES } from "../types";
 
 
-
-
-
 const auth = (...roles: ROLES[]) => {
   return async (req: Request, res: Response, next: NextFunction) => {
     try {
@@ -56,6 +53,8 @@ const auth = (...roles: ROLES[]) => {
       }
 
       req.user = decoded;
+  
+    console.log("Auth_middleware",req.user)
 
       next();
     } catch (error) {
